@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-16"?>
+<ObjectRepositoryTargetData ContentHash="W9-JhIWIhUijkUmxysm5tA" Reference="CPLIG3gNH0223Pw4dlR3Pw/oorKezQ-8kCzxk5-L60AOQ" xmlns="http://schemas.uipath.com/workflow/activities/uix" xmlns:scg="clr-namespace:System.Collections.Generic;assembly=System.Private.CoreLib" xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml">
+  <ObjectRepositoryTargetData.Data>
+    <TargetAnchorable x:Key="TargetAnchorable" BrowserURL="acme-test.uipath.com/testdata/checks/306/Check-Request-For-94762457.pdf" CVScreenId="bc6aba2b-864c-4bca-8a21-d90caa2497ef" CvType="AnyWordGroup" DesignTimeRectangle="440, 375, 94, 21" ElementType="Text" ElementVisibilityArgument="Interactive" Guid="1c1722c5-72a9-430b-a98d-45b26a83263b" ScopeSelectorArgument="&lt;html app='msedge.exe' title='Check-Request-For-94762457.pdf' /&gt;" SearchSteps="CV" TargetType="ComputerVisionBased" Version="V6" WaitForReadyArgument="Interactive">
+      <TargetAnchorable.Anchors>
+        <scg:List x:TypeArguments="ITarget" Capacity="4">
+          <Target CVScreenId="bc6aba2b-864c-4bca-8a21-d90caa2497ef" CvTextArea="333, 319, 95, 16" CvTextArgument="Client Name" CvType="Text" DesignTimeRectangle="333, 376, 95, 16" ElementType="Text" Guid="ab1e1557-5608-452b-aad6-3f6ee4a62000" SearchSteps="CV" TargetType="ComputerVisionBased" />
+        </scg:List>
+      </TargetAnchorable.Anchors>
+      <imageRef attrName="InformativeScreenshot" originalValue="09d5b3460834550579e972bf8b993c75.png" xmlns="">0gu_Y4H-fqk6M5oyGd6RWhg</imageRef>
+    </TargetAnchorable>
+    <x:String x:Key="ActivityType">GetText</x:String>
+  </ObjectRepositoryTargetData.Data>
+</ObjectRepositoryTargetData>

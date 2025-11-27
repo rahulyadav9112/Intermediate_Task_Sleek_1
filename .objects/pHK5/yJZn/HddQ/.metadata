@@ -1,0 +1,13 @@
+﻿{
+  "Name": "Edge ACME System 1 - Log In",
+  "Type": "Screen",
+  "Id": "HddQtHrAYUeFZ-ZY_gsauQ",
+  "Reference": "CPLIG3gNH0223Pw4dlR3Pw/HddQtHrAYUeFZ-ZY_gsauQ",
+  "ParentRef": "CPLIG3gNH0223Pw4dlR3Pw/yJZn0sdd5EuJfhRmOawiRw",
+  "Created": "2025-11-26T11:50:50.9113339Z",
+  "Updated": "2025-11-26T11:50:50.9113339Z",
+  "CreatedBy": [
+    "UiPath.UIAutomationCore, Version=25.10.19.0, Culture=neutral, PublicKeyToken=null",
+    "UiPath.Platform, Version=25.10.1.0, Culture=neutral, PublicKeyToken=null"
+  ]
+}
